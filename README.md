@@ -62,7 +62,6 @@ Berisi informasi alamat pabrik/workshop di Parung, Bogor, jam operasional, hak c
 ## Struktur Direktori Proyek
 
 ```text
-=======
 Web Alibata/
 ├── index.html      # Berkas utama halaman landing page
 ├── script.js       # Logika interaktif Alpine.js untuk peta, bedah kasur, dan kalkulator
