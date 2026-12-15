@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Alibata Foam — Landing Page & Kalkulator Pemesanan Kasur
 
 Website *landing page* interaktif untuk **Alibata Foam**, produsen kasur busa berkualitas dan ramah lingkungan yang berlokasi di Parung, Bogor (berdiri sejak 2022). Proyek ini dikembangkan untuk menyajikan profil perusahaan, jangkauan distribusi, struktur material kasur, katalog produk, serta fitur kalkulator estimasi harga kasur ukuran standar maupun *custom* secara otomatis.
@@ -63,11 +62,9 @@ Berisi informasi alamat pabrik/workshop di Parung, Bogor, jam operasional, hak c
 ## Struktur Direktori Proyek
 
 ```text
-alibata-foam/
+=======
+Web Alibata/
 ├── index.html      # Berkas utama halaman landing page
 ├── script.js       # Logika interaktif Alpine.js untuk peta, bedah kasur, dan kalkulator
 ├── img/            # Direktori aset gambar (peta sebaran, diagram kasur, foto produk)
 └── README.md       # Dokumentasi proyek
-=======
-# Alibata-Foam
->>>>>>> 48ac5e51ae8a5ae995245c2241502b3049f6a6d2
